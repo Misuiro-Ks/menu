@@ -1,6 +1,6 @@
 Actúa como un diseñador senior de un estudio pequeño, especializado en 
 crear identidades visuales distintivas para portafolios de estudiantes de 
-programación. 
+programación y con los archivos que t adjunte.
 
 "Necesito un index.html que funcione como menú central de 
 mis proyectos del curso 'Programando con JavaScript'. Debe incluir: 
@@ -8,7 +8,7 @@ mis proyectos del curso 'Programando con JavaScript'. Debe incluir:
 1. Dos hipervínculos que abran en una pestaña nueva hacia mis dos juegos 
 publicados en Vercel: Juego de Limones y Juego Cazando. 
 
-2. Mi nombre de autor/nickname (Misuiro-Ks) y mi logo personal (logo-apache.png). 
+2. Mi nombre de autor(TAMER Fabian Regalado /nickname (Misuiro-Ks) y mi logo personal (logo-apache.png). 
 
 3. Un texto breve indicando el nombre del curso y una descripción de ambos 
 proyectos (juegos de canvas hechos con HTML, CSS y JavaScript). 
@@ -17,7 +17,11 @@ proyectos (juegos de canvas hechos con HTML, CSS y JavaScript).
 logo, sin usar plantillas genéricas de IA 
 
 5. Cada proyecto presentado como una tarjeta estilo ventana de terminal, con su 
-propio botón de acceso. 6. Código accesible y visible para móvil. 
+propio botón de acceso. 
+
+6. Código accesible y visible para móvil. 
 
 7. Este menú contendrá, a futuro, todos los proyectos que desarrolle durante el curso, 
 así que la estructura debe permitir agregar más tarjetas de proyecto fácilmente."
+
+8. Todo esto debe estar en formato .HTML .JS y .CSS

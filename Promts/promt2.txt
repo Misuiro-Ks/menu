@@ -1,0 +1,8 @@
+Actúa como diseñador front-end, adaptando la arquitectura visual de Digimon sin usar
+personajes, logos ni nombres registrados de ninguna franquicia.
+
+"Quiero un rediseño inspirado en la arquitectura visual de los dispositivos
+digitales de bolsillo tipo 'Digimon' (pantalla LCD, cuerpo de dispositivo,
+botones, campo digital con grid), pero sin infringir derechos de autor: nada
+de logos, personajes, nombres ni assets originales de la franquicia, solo la
+idea de arquitectura (dispositivo + pantalla + campo digital)."

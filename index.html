@@ -10,364 +10,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-:root{
-
-    --fondo:#0d1117;
-    --panel:#161b22;
-    --panel2:#1d2430;
-
-    --borde:#2f81f7;
-
-    --texto:#e6edf3;
-    --gris:#8b949e;
-
-    --verde:#3fb950;
-    --azul:#2f81f7;
-
-}
-
-body{
-
-    font-family:'Fira Code',monospace;
-    background:linear-gradient(180deg,#06080d,#111827);
-    color:var(--texto);
-
-    min-height:100vh;
-
-}
-
-/*========================*/
-
-body::before{
-
-content:"";
-
-position:fixed;
-
-width:100%;
-height:100%;
-
-background:
-
-linear-gradient(rgba(255,255,255,.02) 1px, transparent 1px),
-
-linear-gradient(90deg, rgba(255,255,255,.02) 1px, transparent 1px);
-
-background-size:40px 40px;
-
-opacity:.25;
-
-pointer-events:none;
-
-}
-
-/*========================*/
-
-.container{
-
-width:min(1100px,90%);
-
-margin:auto;
-
-padding:50px 0;
-
-}
-
-/*========================*/
-
-header{
-
-text-align:center;
-
-margin-bottom:55px;
-
-}
-
-.logo{
-
-width:170px;
-
-border-radius:50%;
-
-box-shadow:
-
-0 0 30px rgba(47,129,247,.4),
-
-0 0 70px rgba(47,129,247,.15);
-
-margin-bottom:20px;
-
-transition:.4s;
-
-}
-
-.logo:hover{
-
-transform:scale(1.05);
-
-}
-
-h1{
-
-font-size:2.4rem;
-
-margin-bottom:10px;
-
-}
-
-.nickname{
-
-color:var(--azul);
-
-}
-
-.course{
-
-display:inline-block;
-
-margin:15px 0;
-
-padding:8px 20px;
-
-border:1px solid var(--borde);
-
-border-radius:30px;
-
-color:#7cc3ff;
-
-}
-
-.description{
-
-max-width:760px;
-
-margin:auto;
-
-line-height:1.8;
-
-color:var(--gris);
-
-}
-
-/*========================*/
-
-.section-title{
-
-margin:50px 0 25px;
-
-color:#58a6ff;
-
-font-size:1.2rem;
-
-}
-
-/*========================*/
-
-.projects{
-
-display:grid;
-
-grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-
-gap:25px;
-
-}
-
-/*========================*/
-
-.card{
-
-background:var(--panel);
-
-border:1px solid #30363d;
-
-border-radius:12px;
-
-overflow:hidden;
-
-transition:.35s;
-
-}
-
-.card:hover{
-
-transform:translateY(-8px);
-
-border-color:var(--azul);
-
-box-shadow:0 10px 30px rgba(47,129,247,.18);
-
-}
-
-/*========================*/
-
-.terminal-top{
-
-background:#0f1722;
-
-padding:12px 18px;
-
-display:flex;
-
-align-items:center;
-
-justify-content:space-between;
-
-border-bottom:1px solid #30363d;
-
-}
-
-.buttons{
-
-display:flex;
-
-gap:8px;
-
-}
-
-.dot{
-
-width:12px;
-
-height:12px;
-
-border-radius:50%;
-
-}
-
-.red{background:#ff5f56;}
-.yellow{background:#ffbd2f;}
-.green{background:#27c93f;}
-
-.title{
-
-font-size:.85rem;
-
-color:#8b949e;
-
-}
-
-/*========================*/
-
-.content{
-
-padding:28px;
-
-}
-
-.content h2{
-
-margin-bottom:15px;
-
-color:white;
-
-font-size:1.3rem;
-
-}
-
-.content p{
-
-color:var(--gris);
-
-line-height:1.8;
-
-margin-bottom:25px;
-
-}
-
-/*========================*/
-
-.btn{
-
-display:inline-block;
-
-padding:13px 28px;
-
-border-radius:8px;
-
-text-decoration:none;
-
-font-weight:bold;
-
-background:var(--azul);
-
-color:white;
-
-transition:.3s;
-
-}
-
-.btn:hover{
-
-background:#4f9dff;
-
-transform:scale(1.05);
-
-}
-
-/*========================*/
-
-footer{
-
-margin-top:70px;
-
-padding:25px;
-
-text-align:center;
-
-color:#666;
-
-font-size:.85rem;
-
-border-top:1px solid #30363d;
-
-}
-
-.cursor{
-
-color:#58a6ff;
-
-animation:blink 1s infinite;
-
-}
-
-@keyframes blink{
-
-50%{
-
-opacity:0;
-
-}
-
-}
-
-@media(max-width:700px){
-
-.logo{
-
-width:130px;
-
-}
-
-h1{
-
-font-size:2rem;
-
-}
-
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 
 </head>
 
@@ -375,25 +20,37 @@ font-size:2rem;
 
 <div class="container">
 
-<header>
+<div class="device">
+
+<div class="device-vents"><span></span><span></span><span></span></div>
+
+<div class="screen">
+
+<p class="crumb">&gt; CONECTANDO_AL_CAMPO_DIGITAL...</p>
+
+<div class="id-row">
 
 <img src="logo-apache.png" class="logo" alt="Logo Apache Revenge">
 
-<h1>
+<div class="id-text">
 
-<span class="nickname">Misuiro-Ks</span>
+<p class="id-label">TAMER · Fabián Regalado</p>
 
-</h1>
+<h1><span class="nickname">Misuiro-Ks</span></h1>
+
+</div>
+
+</div>
 
 <div class="course">
 
-Programando con JavaScript
+CURSO: PROGRAMANDO CON JAVASCRIPT
 
 </div>
 
 <p class="description">
 
-Bienvenido a mi portafolio del curso <strong>Programando con JavaScript</strong>.
+Bienvenido a mi bitácora del curso <strong>Programando con JavaScript</strong>.
 Aquí iré publicando todos los proyectos desarrollados durante el aprendizaje.
 Actualmente contiene dos videojuegos realizados con
 <strong>HTML5 Canvas</strong>,
@@ -403,7 +60,15 @@ puntajes, vidas y mecánicas de juego.
 
 </p>
 
-</header>
+</div>
+
+<div class="device-buttons">
+<span class="dbtn a"></span>
+<span class="dbtn b"></span>
+<span class="dbtn c"></span>
+</div>
+
+</div>
 
 <h3 class="section-title">
 
@@ -431,7 +96,7 @@ puntajes, vidas y mecánicas de juego.
 
 <div class="title">
 
-Juego-Limones.js
+DATA_01 // limones.exe
 
 </div>
 
@@ -449,13 +114,15 @@ velocidad del juego.
 
 </p>
 
+<div class="bar"><span data-progress="78"></span></div>
+
 <a class="btn"
 
 href="https://juego-limones-ten-iota.vercel.app/"
 
 target="_blank">
 
-Abrir Proyecto
+Transferir Datos ▸
 
 </a>
 
@@ -479,7 +146,7 @@ Abrir Proyecto
 
 <div class="title">
 
-Juego-Cazando.js
+DATA_02 // cazando.exe
 
 </div>
 
@@ -497,13 +164,15 @@ de dificultad.
 
 </p>
 
+<div class="bar"><span data-progress="64"></span></div>
+
 <a class="btn"
 
 href="https://juego-cazando-sepia.vercel.app/"
 
 target="_blank">
 
-Abrir Proyecto
+Transferir Datos ▸
 
 </a>
 
@@ -526,7 +195,4 @@ SOLO COPIA ESTE ARTICLE Y CAMBIA LOS DATOS.
 
 </footer>
 
-</div>
-
-</body>
 </html>
